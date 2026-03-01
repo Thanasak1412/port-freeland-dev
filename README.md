@@ -1,36 +1,99 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Developer Portfolio
+
+A modern, high-performance developer portfolio built with Next.js 15, React 19, Tailwind CSS 4, and shadcn/ui.
+
+## Features
+
+- ⚡ **Performance**: Built on Next.js App Router with Server Components
+- 🎨 **Design**: Tailwind CSS 4 with a custom design system and dark mode support
+- 📱 **Responsive**: Mobile-first approach for all screen sizes
+- 🌐 **Internationalization**: Content management system for English and Thai
+- 🔍 **SEO**: Optimized metadata, sitemap, JSON-LD, and Open Graph tags
+- ♿ **Accessibility**: Keyboard navigation, ARIA labels, and semantic HTML
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Node.js 18+ 
+- npm or pnpm
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/yourusername/portfolio.git
+   cd portfolio
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   # or
+   pnpm install
+   ```
+
+3. Set up environment variables:
+   ```bash
+   cp .env.example .env.local
+   # Populate .env.local with any necessary values
+   ```
+
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `npm run dev`: Start development server
+- `npm run build`: Build for production
+- `npm start`: Start production server
+- `npm run lint`: Run ESLint checks
+- `npm run format`: Fix linting issues automatically
 
-## Learn More
+## Content Management
 
-To learn more about Next.js, take a look at the following resources:
+### Adding Projects
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+To add a new project, edit `src/content/projects.ts` and add a new object to the `projects` array:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```typescript
+{
+  slug: "project-name",
+  title: "Project Title",
+  summary: "Short description...",
+  role: "Lead Developer",
+  techStack: ["React", "Next.js", "TypeScript"],
+  tags: ["Web App", "Open Source"],
+  period: "2024",
+  problem: "Detailed problem statement...",
+  solution: "How you solved it...",
+  results: ["Metric 1", "Metric 2"],
+  screenshots: ["/projects/demo-1.jpg"], // Place images in public/projects/
+  links: {
+    demo: "https://demo.com",
+    github: "https://github.com/..."
+  }
+}
+```
 
-## Deploy on Vercel
+### Internationalization (EN/TH)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Content is managed in `src/content/site.ts`. The structure follows a dictionary pattern.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+To switch languages, use the language toggle in the navigation bar. The preference is persisted in local storage.
+
+## Deployment on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new).
+
+1. Push your code to a GitHub repository.
+2. Go to Vercel and "Import Project".
+3. Select your repository.
+4. Leave the build settings as default.
+5. Click **Deploy**.
+
+For more details, check out [Next.js Deployment Documentation](https://nextjs.org/docs/deployment).
