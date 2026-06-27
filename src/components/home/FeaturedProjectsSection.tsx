@@ -12,12 +12,12 @@ import { content } from "@/content/site"
 
 const featuredProjects = [
   {
-    title: "E-Commerce Dashboard",
-    description: "A comprehensive dashboard for managing products, orders, and customers with real-time analytics.",
-    tags: ["Next.js", "Tailwind CSS", "Prisma"],
-    role: "Lead Frontend Engineer",
-    highlights: ["Improved load time by 40%", "Implemented real-time updates via WebSockets"],
-    link: "/projects/e-commerce-dashboard",
+    title: "Freelance Starter Website",
+    description: "A production-ready bilingual starter website for freelancers and SMEs with reusable sections, SEO routes, and contact form handling.",
+    tags: ["Next.js", "TypeScript", "Bilingual"],
+    role: "Full-Stack Developer",
+    highlights: ["Centralized EN/TH content for quick customization", "Built reusable sections for common business website pages"],
+    link: "/projects/freelance-starter-website",
   },
   {
     title: "Social Media App",

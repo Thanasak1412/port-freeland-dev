@@ -18,27 +18,28 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    slug: "e-commerce-dashboard",
-    title: "E-Commerce Analytics Dashboard",
-    summary: "A real-time dashboard for e-commerce businesses to track sales, inventory, and customer insights with predictive analytics.",
-    role: "Lead Frontend Engineer",
-    techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Recharts", "Supabase"],
-    tags: ["Dashboard", "Analytics", "SaaS"],
-    period: "2023",
-    problem: "Small to medium e-commerce business owners lacked a unified view of their data, often relying on scattered spreadsheets and disconnected tools, leading to delayed decision-making.",
-    solution: "Built a centralized dashboard aggregating data from Shopify and WooCommerce APIs. Implemented real-time WebSocket updates for order tracking and used machine learning models (via Python backend) to forecast inventory needs.",
+    slug: "freelance-starter-website",
+    title: "Freelance Starter Website",
+    summary: "A production-ready bilingual starter website for freelancers and SMEs, built with reusable sections, SEO routes, theme support, and an SMTP-powered contact form.",
+    role: "Full-Stack Developer",
+    techStack: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "Nodemailer", "Zod"],
+    tags: ["Portfolio Reference", "Business Website", "SME", "Next.js", "Bilingual"],
+    period: "2026",
+    problem: "Freelancers and small businesses often need a professional website quickly, but rebuilding common sections such as services, pricing, FAQ, portfolio, contact, SEO, and bilingual content from scratch takes unnecessary time.",
+    solution: "Built a reusable website starter with centralized EN/TH content, reusable UI sections, dark and light themes, responsive layouts, SEO metadata, sitemap and robots routes, and a real SMTP-backed contact form with validation.",
     results: [
-      "Reduced time-to-insight for store owners from hours to seconds.",
-      "Predicted low stock events with 90% accuracy, reducing stockouts.",
-      "Scaled to support 500+ active merchants."
+      "Created a clean starting point for freelance, SME, and business landing page projects.",
+      "Centralized bilingual content so copy, navigation, services, pricing, FAQ, and contact text can be customized quickly.",
+      "Documented the architecture and included real screenshots for portfolio review."
     ],
     screenshots: [
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2670&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2426&auto=format&fit=crop"
+      "/projects/freelance-starter-website/home-light.png",
+      "/projects/freelance-starter-website/home-dark.png",
+      "/projects/freelance-starter-website/services.png",
+      "/projects/freelance-starter-website/contact-form-success.png"
     ],
     links: {
-      demo: "https://demo.example.com",
-      github: "https://github.com/example/repo"
+      github: "https://github.com/Thanasak1412/freelance-starter-website"
     }
   },
   {
